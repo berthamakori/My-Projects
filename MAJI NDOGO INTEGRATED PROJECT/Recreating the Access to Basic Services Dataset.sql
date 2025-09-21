@@ -1,0 +1,10 @@
+-- SELECT 
+-- 	* 
+-- FROM 
+-- 	united_nations.geographic_location AS Geo
+-- LEFT JOIN
+-- 	united_nations.economic_indicators AS Econ
+-- 		ON Geo.Country_name = Econ.Country_name
+-- LEFT JOIN
+-- 	united_nations.basic_services AS SVC
+-- 		ON Geo.Country_name = SVC.Country_name;
